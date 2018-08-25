@@ -1,5 +1,3 @@
-## FAQ
-
 ### Q：CTBX 的 Log 在哪里？
 
 CTBX 的 Log 会单独存放在 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下，只有少部分关键 Log 会直接输出到 Coolq 来帮助用户解决问题。
