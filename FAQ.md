@@ -11,7 +11,7 @@ CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己
 - 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/config/` 下有没有 **config.json** 文件（而不是 config_example.json）。
 - 检查 CTBX 的日志文件，查看启动失败的原因。
 
-如果这几步走下来还是无法解决问题的话可以参考提问指引。
+如果这几步走下来还是无法解决问题的话可以参考[提问指引](https://github.com/JogleLew/coolq-telegram-bot-x/wiki/%E6%8F%90%E9%97%AE%E6%8C%87%E5%BC%95)。
 
 ### Q：Bot 拿不到消息？/QQ->TG 正常但是 TG->QQ 无法转发？
 
@@ -23,4 +23,4 @@ CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己
 
 ### Q：为什么 CTBX 又双叒叕崩了？
 
-目前 CTBX 还是一个很不完善的项目，如果遇到这种问题非常欢迎您按照提问指导在 issue 中提出，我们会尽力解决。
+目前 CTBX 还是一个很不完善的项目，如果遇到这种问题非常欢迎您按照[提问指导](https://github.com/JogleLew/coolq-telegram-bot-x/wiki/%E6%8F%90%E9%97%AE%E6%8C%87%E5%BC%95)在 issue 中提出，我们会尽力解决。
