@@ -1,0 +1,28 @@
+## FAQ
+
+### Q：CTBX 的 Log 在哪里？
+
+CTBX 的 Log 会单独存放在 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下，只有少部分关键 Log 会直接输出到 Coolq 来帮助用户解决问题。
+
+### Q：CTBX启动失败
+
+CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己的配置。
+
+- 检查 Coolq 的 Log 有没有相关提示，比如权限问题、网络问题。
+- 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下面有没有日志，如果没有请尝试给足权限。
+- 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/config/` 下有没有 **config.json** 文件（而不是 config_example.json）。
+- 检查 CTBX 的日志文件，查看启动失败的原因。
+
+如果这几步走下来还是无法解决问题的话可以参考提问指引。
+
+### Q：Bot 拿不到消息？/QQ->TG 正常但是 TG->QQ 无法转发？
+
+这种问题一般出现在 TG 这边的 Bot 打开了 Privacy Mode，可以尝试 BotFather=>Groip Privacy=>Turn off，另外请检查 Bot 是否有正常的发言权限。
+
+### Q：为什么 TG 的 stickers/photo 无法转发到 QQ？
+
+目前只有 Coolq Pro 具有发图的能力，Coolq Air 不能发送图片，CTBX 在这里的逻辑还没有优化。
+
+### Q：为什么 CTBX 又双叒叕崩了？
+
+目前 CTBX 还是一个很不完善的项目，如果遇到这种问题非常欢迎您按照提问指导在 issue 中提出，我们会尽力解决。
