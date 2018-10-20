@@ -15,7 +15,9 @@ CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己
 
 ### Q：Bot 拿不到消息？/QQ->TG 正常但是 TG->QQ 无法转发？
 
-这种问题一般出现在 TG 这边的 Bot 打开了 Privacy Mode，可以尝试 BotFather=>Groip Privacy=>Turn off，另外请检查 Bot 是否有正常的发言权限。
+这种问题一般出现在 TG 这边的 Bot 打开了 Privacy Mode，可以尝试 BotFather=>Group Privacy=>Turn off，另外请检查 Bot 是否有正常的发言权限。
+
+**另外如果 bot 已经加入了 group，需要先 remove 后再加入才能使上述设置生效。**
 
 ### Q：为什么 TG 的 stickers/photo 无法转发到 QQ？
 
