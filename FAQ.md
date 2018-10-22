@@ -9,7 +9,7 @@ CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己
 - 检查 Coolq 的 Log 有没有相关提示，比如权限问题、网络问题。
 - 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下面有没有日志，如果没有请尝试给足权限。
 - 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/config/` 下有没有 **config.json** 文件（而不是 config_example.json）。
-- 检查 JSON 文件的语法，如果不确定写的是否正确这里提供一个在线验证的网站 [jsonformatter[(https://jsonformatter.curiousconcept.com/) 或者 [菜鸟工具](https://c.runoob.com/front-end/53)
+- 检查 JSON 文件的语法，如果不确定写的是否正确这里提供一个在线验证的网站 [jsonformatter](https://jsonformatter.curiousconcept.com/) 或者 [菜鸟工具](https://c.runoob.com/front-end/53)
 - 检查 CTBX 的日志文件，查看启动失败的原因（比如网络原因、权限问题等等）。
 
 如果这几步走下来还是无法解决问题的话可以参考[提问指引](https://github.com/JogleLew/coolq-telegram-bot-x/wiki/%E6%8F%90%E9%97%AE%E6%8C%87%E5%BC%95)。
