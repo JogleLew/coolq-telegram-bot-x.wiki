@@ -6,7 +6,7 @@ CTBX 的 Log 会单独存放在 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下�
 
 CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己的配置。
 
-- 检查 Coolq 的 Log 有没有相关提示，比如权限问题、网络问题。注意在 Windows 下开启 Shadowsocks-Windows 的全局模式是无法代理 Coolq 以及 CTBX 流量的，具体可以参考 #19。
+- 检查 Coolq 的 Log 有没有相关提示，比如权限问题、网络问题。**注意在 Windows 下开启 Shadowsocks-Windows 的全局模式是无法代理 Coolq 以及 CTBX 流量的，具体可以参考** [#16](https://github.com/JogleLew/coolq-telegram-bot-x/issues/16)。
 - 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下面有没有日志，如果没有请尝试给足权限。
 - 检查 `CoolQ_Root_Directory/app/top.jogle.ctbx/config/` 下有没有 **config.json** 文件（而不是 config_example.json）。
 - 检查 JSON 文件的语法，如果不确定写的是否正确这里提供一个在线验证的网站 [jsonformatter](https://jsonformatter.curiousconcept.com/) 或者 [菜鸟工具](https://c.runoob.com/front-end/53)
