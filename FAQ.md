@@ -2,6 +2,8 @@
 
 CTBX 的 Log 会单独存放在 `CoolQ_Root_Directory/app/top.jogle.ctbx/` 下，只有少部分关键 Log 会直接输出到 Coolq 来帮助用户解决问题。
 
+注意请用 UTF-8 编码打开日志。
+
 ### Q：CTBX启动失败/配置文件错误
 
 CTBX 的配置相对来说要简单很多，您可以按以下顺序检查自己的配置。
